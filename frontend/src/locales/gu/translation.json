@@ -1,0 +1,38 @@
+{
+    "auth": {
+      "login": "લૉગ ઇન કરો",
+      "register": "નોંધણી કરો",
+      "email": "ઇમેઇલ સરનામું",
+      "password": "પાસવર્ડ",
+      "phone": "ફોન નંબર",
+      "submit": "સબમિટ કરો"
+    },
+    "dashboard": {
+      "welcome": "સ્વાગત છે",
+      "report_issue": "સમસ્યાની જાણ કરો",
+      "my_complaints": "મારી ફરિયાદો",
+      "tasks": "મારા કાર્યો",
+      "analytics": "પ્લેટફોર્મ વિશ્લેષણ"
+    },
+    "form": {
+      "title": "સમસ્યાનું શીર્ષક",
+      "description": "સમસ્યાનું સ્પષ્ટ વર્ણન કરો",
+      "category": "શ્રેણી પસંદ કરો",
+      "location": "સ્થાન",
+      "upload_image": "છબી પુરાવો અપલોડ કરો",
+      "submit_complaint": "ફરિયાદ સબમિટ કરો"
+    },
+    "status": {
+      "pending": "પેન્ડિંગ",
+      "assigned": "સોંપેલ",
+      "in_progress": "પ્રગતિમાં",
+      "resolved": "ઉકેલાઈ ગયું",
+      "rejected": "નકારવામાં આવ્યું"
+    },
+    "nav": {
+      "home": "હોમ",
+      "dashboard": "ડેશબોર્ડ",
+      "logout": "લૉગ આઉટ કરો",
+      "language": "ભાષા"
+    }
+  }

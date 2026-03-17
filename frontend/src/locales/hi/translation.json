@@ -1,0 +1,38 @@
+{
+  "auth": {
+    "login": "लॉग इन करें",
+    "register": "पंजीकरण करें",
+    "email": "ईमेल पता",
+    "password": "पासवर्ड",
+    "phone": "फ़ोन नंबर",
+    "submit": "जमा करें"
+  },
+  "dashboard": {
+    "welcome": "नमस्ते",
+    "report_issue": "समस्या दर्ज करें",
+    "my_complaints": "मेरी शिकायतें",
+    "tasks": "मेरे कार्य",
+    "analytics": "प्लेटफ़ॉर्म विश्लेषिकी"
+  },
+  "form": {
+    "title": "समस्या का शीर्षक",
+    "description": "समस्या का स्पष्ट रूप से वर्णन करें",
+    "category": "श्रेणी चुनें",
+    "location": "स्थान",
+    "upload_image": "छवि प्रमाण अपलोड करें",
+    "submit_complaint": "शिकायत दर्ज करें"
+  },
+  "status": {
+    "pending": "लंबित",
+    "assigned": "सौंपा गया",
+    "in_progress": "प्रगति में है",
+    "resolved": "समाधान हो गया",
+    "rejected": "अस्वीकृत"
+  },
+  "nav": {
+    "home": "होम",
+    "dashboard": "डैशबोर्ड",
+    "logout": "लॉग आउट करें",
+    "language": "भाषा"
+  }
+}

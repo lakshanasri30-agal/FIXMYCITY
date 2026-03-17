@@ -1,0 +1,38 @@
+{
+  "auth": {
+    "login": "Login",
+    "register": "Register",
+    "email": "Email Address",
+    "password": "Password",
+    "phone": "Phone Number",
+    "submit": "Submit"
+  },
+  "dashboard": {
+    "welcome": "Welcome",
+    "report_issue": "Report an Issue",
+    "my_complaints": "My Complaints",
+    "tasks": "My Tasks",
+    "analytics": "Platform Analytics"
+  },
+  "form": {
+    "title": "Issue Title",
+    "description": "Describe the problem clearly",
+    "category": "Select Category",
+    "location": "Location",
+    "upload_image": "Upload Image Proof",
+    "submit_complaint": "Submit Complaint"
+  },
+  "status": {
+    "pending": "Pending",
+    "assigned": "Assigned",
+    "in_progress": "In Progress",
+    "resolved": "Resolved",
+    "rejected": "Rejected"
+  },
+  "nav": {
+    "home": "Home",
+    "dashboard": "Dashboard",
+    "logout": "Logout",
+    "language": "Language"
+  }
+}

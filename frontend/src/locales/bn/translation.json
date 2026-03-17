@@ -1,0 +1,38 @@
+{
+    "auth": {
+      "login": "লগইন করুন",
+      "register": "নিবন্ধন করুন",
+      "email": "ইমেল ঠিকানা",
+      "password": "পাসওয়ার্ড",
+      "phone": "ফোন নম্বর",
+      "submit": "জমা দিন"
+    },
+    "dashboard": {
+      "welcome": "স্বাগতম",
+      "report_issue": "সমস্যা রিপোর্ট করুন",
+      "my_complaints": "আমার অভিযোগ",
+      "tasks": "আমার কাজ",
+      "analytics": "প্ল্যাটফর্ম বিশ্লেষণ"
+    },
+    "form": {
+      "title": "সমস্যার শিরোনাম",
+      "description": "সমস্যাটি পরিষ্কারভাবে বর্ণনা করুন",
+      "category": "বিভাগ নির্বাচন করুন",
+      "location": "অবস্থান",
+      "upload_image": "চিত্র প্রমাণ আপলোড করুন",
+      "submit_complaint": "অভিযোগ জমা দিন"
+    },
+    "status": {
+      "pending": "অপেক্ষমাণ",
+      "assigned": "নির্ধারিত",
+      "in_progress": "প্রক্রিয়াধীন",
+      "resolved": "সমাধান হয়েছে",
+      "rejected": "প্রত্যাখ্যাত"
+    },
+    "nav": {
+      "home": "হোম",
+      "dashboard": "ড্যাশবোর্ড",
+      "logout": "লগ আউট",
+      "language": "ভাষা"
+    }
+  }
